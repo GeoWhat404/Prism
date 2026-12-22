@@ -63,5 +63,3 @@ int psf2_load_font(struct font *font) {
 
     return 0;
 }
-
-

@@ -390,4 +390,3 @@ uint32_t graphics_get_ctx_height(graphics_ctx_t *ctx) { return ctx->ctx_height; 
 uint32_t graphics_get_ctx_pitch(graphics_ctx_t *ctx) { return ctx->pitch; }
 
 struct graphics_framebuffer graphics_get_framebuffer() { return _framebuffer; }
-

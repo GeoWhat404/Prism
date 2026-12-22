@@ -35,4 +35,3 @@
 #define GET_G(rgb) (((rgb) >> 8) & 0xFF)
 #define GET_B(rgb) ((rgb) & 0xFF)
 #define COLOR(rgb) COLOR_RGB(GET_R(rgb), GET_G(rgb), GET_B(rgb))
-

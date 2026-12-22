@@ -9,4 +9,3 @@ _font_header:
 
 _font_glyph_table:
     incbin FONT, 32
-

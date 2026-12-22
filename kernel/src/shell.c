@@ -77,9 +77,9 @@ static void print_graphics_context() {
     printf(B_GRN"  ctx_width:            "B_BLU"%d\n"RES, g_ctx->ctx_width);
     printf(B_GRN"  ctx_height:           "B_BLU"%d\n"RES, g_ctx->ctx_height);
     printf(B_GRN"  pitch:                "B_BLU"%u\n"RES, g_ctx->pitch);
-    
+
     printf(B_GRN"  buffer_count:         "B_YEL"%s\n"RES, get_buffer_count_str(g_ctx->buffer_count));
-    
+
     printf(B_GRN"  buffer_size:          "B_BLU"%zu bytes\n"RES, g_ctx->buffer_size);
     printf(B_GRN"  buffer:               "B_GRN"%p\n"RES, g_ctx->buffer);
     printf(B_GRN"  buffer0:              "B_GRN"%p\n"RES, g_ctx->buffer0);

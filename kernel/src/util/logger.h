@@ -22,4 +22,3 @@
     do { log_debug(fmt, ##__VA_ARGS__);             \
          log_printf(LVL_DEBUG, fmt, ##__VA_ARGS__); \
     } while(0)
-

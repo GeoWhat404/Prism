@@ -35,5 +35,3 @@
 #define gfx_get_screen_width()                 graphics_get_screen_width()
 #define gfx_get_screen_height()                graphics_get_screen_height()
 #define gfx_get_framebuffer()                  graphics_get_framebuffer()
-
-

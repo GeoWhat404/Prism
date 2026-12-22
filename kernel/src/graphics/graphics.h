@@ -106,4 +106,3 @@ uint32_t graphics_get_ctx_height(graphics_ctx_t *ctx);
 uint32_t graphics_get_ctx_pitch(graphics_ctx_t *ctx);
 
 struct graphics_framebuffer graphics_get_framebuffer();
-
